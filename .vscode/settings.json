@@ -1,0 +1,12 @@
+{
+    "editor.folding": true,
+    "editor.fontSize": 14,
+    "editor.tabSize": 2,
+    "editor.quickSuggestions": {
+      "other": "off",
+      "comments": "off",
+      "strings": "off"
+    },
+    "editor.wordWrap": "off",
+    "files.autoSave": "onFocusChange"
+}
